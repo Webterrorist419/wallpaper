@@ -1,0 +1,27 @@
+{
+  "id": "OcUhNQS3cZNZ7qx0",
+  "filename": "OcUhNQS3cZNZ7qx0.jpg",
+  "original": "/images/originals/OcUhNQS3cZNZ7qx0.jpg",
+  "thumbnail": "/images/thumbnails/OcUhNQS3cZNZ7qx0.webp",
+  "thumbnailSmall": "/images/thumbnails/small/OcUhNQS3cZNZ7qx0.webp",
+  "title": "Amber horizon",
+  "description": "Original procedural artwork from the Kelvorian sample collection.",
+  "category": "abstract",
+  "tags": [
+    "abstract",
+    "geometric",
+    "sample"
+  ],
+  "width": 3840,
+  "height": 2160,
+  "ratio": "16:9",
+  "orientation": "landscape",
+  "format": "jpg",
+  "bytes": 259588,
+  "sha256": "de390cb1efe2e0b60f217d2e219dc58df57f22f8e55379846f8ddde5f9c9b9f9",
+  "publishedAt": "2026-12-10T18:47:11Z",
+  "author": "Kelvorian sample collection",
+  "source": "",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "localizations": {}
+}

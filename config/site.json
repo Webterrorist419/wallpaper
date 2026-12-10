@@ -1,0 +1,22 @@
+{
+  "origin": "https://wallpaper.kelvorian.online",
+  "mainSite": "https://kelvorian.online",
+  "name": "Kelvorian Wallpapers",
+  "languages": ["en", "ru", "de", "es", "fr", "pt", "tr", "pl", "id", "hi", "it"],
+  "pageSize": 24,
+  "thumbnailWidth": 960,
+  "thumbnailSmallWidth": 480,
+  "thumbnailQuality": 82,
+  "maxFileBytes": 104857600,
+  "maxPixels": 100000000,
+  "minFreeBytes": 1073741824,
+  "stableSeconds": 60,
+  "maxBatchFiles": 250,
+  "maxBatchBytes": 1073741824,
+  "maxOriginalBytes": 107374182400,
+  "commandTimeout": 90,
+  "metadataBackups": 20,
+  "fullBackups": 3,
+  "maxBackupBytes": 21474836480,
+  "contactUrl": "https://kelvorian.online/en/about/"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "HnzeeeIKl7ysRFjz",
+  "filename": "HnzeeeIKl7ysRFjz.jpg",
+  "original": "/images/originals/HnzeeeIKl7ysRFjz.jpg",
+  "thumbnail": "/images/thumbnails/HnzeeeIKl7ysRFjz.webp",
+  "thumbnailSmall": "/images/thumbnails/small/HnzeeeIKl7ysRFjz.webp",
+  "title": "Quiet geometry",
+  "description": "Original procedural artwork from the Kelvorian sample collection.",
+  "category": "abstract",
+  "tags": [
+    "abstract",
+    "geometric",
+    "sample"
+  ],
+  "width": 3840,
+  "height": 2160,
+  "ratio": "16:9",
+  "orientation": "landscape",
+  "format": "jpg",
+  "bytes": 351455,
+  "sha256": "d9dcc8bad2043baf878770390c933ec05dd2ed3ae0a117daf42a4d75abf7dc8b",
+  "publishedAt": "2026-12-10T18:47:16Z",
+  "author": "Kelvorian sample collection",
+  "source": "",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "localizations": {}
+}

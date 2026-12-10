@@ -1,0 +1,27 @@
+{
+  "id": "VyIrhaGcn7CsFThq",
+  "filename": "VyIrhaGcn7CsFThq.jpg",
+  "original": "/images/originals/VyIrhaGcn7CsFThq.jpg",
+  "thumbnail": "/images/thumbnails/VyIrhaGcn7CsFThq.webp",
+  "thumbnailSmall": "/images/thumbnails/small/VyIrhaGcn7CsFThq.webp",
+  "title": "Golden orbit",
+  "description": "Original procedural artwork from the Kelvorian sample collection.",
+  "category": "abstract",
+  "tags": [
+    "abstract",
+    "geometric",
+    "sample"
+  ],
+  "width": 2160,
+  "height": 3840,
+  "ratio": "9:16",
+  "orientation": "portrait",
+  "format": "jpg",
+  "bytes": 372448,
+  "sha256": "761de2298fb1cfb14a81db7c4e25cdbb456136a7b40eb15f7cb1ec792fdd97d9",
+  "publishedAt": "2026-12-10T18:47:14Z",
+  "author": "Kelvorian sample collection",
+  "source": "",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "localizations": {}
+}

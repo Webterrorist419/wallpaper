@@ -1,0 +1,32 @@
+[Unit]
+Description=Kelvorian Wallpapers static publisher
+After=local-fs.target
+
+[Service]
+Type=oneshot
+User=kelvorian-wallpapers
+Group=kelvorian-wallpapers
+WorkingDirectory=/var/www/wallpapers
+ExecStart=/bin/bash /var/www/wallpapers/scripts/process-wallpapers.sh
+UMask=0027
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+RestrictAddressFamilies=AF_UNIX
+ReadWritePaths=/var/www/wallpapers/public /var/www/wallpapers/state /var/www/wallpapers/incoming /var/www/wallpapers/rejected /var/www/wallpapers/logs /var/www/wallpapers/backups
+MemoryMax=1G
+CPUQuota=100%
+TasksMax=32
+LimitFSIZE=2G
+TimeoutStartSec=45min
+Nice=10
+IOSchedulingClass=idle
+StandardOutput=journal
+StandardError=journal

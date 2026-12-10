@@ -1,0 +1,25 @@
+name: Checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  static-and-publisher:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependencies
+        run: sudo apt-get update && sudo apt-get install -y imagemagick jq shellcheck libxml2-utils tidy
+      - name: Shell and JavaScript checks
+        run: |
+          shellcheck -S warning -P scripts install.sh scripts/*.sh
+          node --check public/assets/js/site.js
+      - name: nginx.org source validation
+        run: bash tests/nginx-repository.sh
+      - name: Image codecs
+        run: bash scripts/check-dependencies.sh
+      - name: Static output
+        run: python3 tests/check-output.py public
+      - name: Publication and recovery
+        run: bash tests/integration.sh
+      - name: EXIF, pagination and backups
+        run: bash tests/advanced.sh

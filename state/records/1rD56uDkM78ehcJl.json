@@ -1,0 +1,27 @@
+{
+  "id": "1rD56uDkM78ehcJl",
+  "filename": "1rD56uDkM78ehcJl.jpg",
+  "original": "/images/originals/1rD56uDkM78ehcJl.jpg",
+  "thumbnail": "/images/thumbnails/1rD56uDkM78ehcJl.webp",
+  "thumbnailSmall": "/images/thumbnails/small/1rD56uDkM78ehcJl.webp",
+  "title": "Rose afterglow",
+  "description": "Original procedural artwork from the Kelvorian sample collection.",
+  "category": "abstract",
+  "tags": [
+    "abstract",
+    "geometric",
+    "sample"
+  ],
+  "width": 3840,
+  "height": 2160,
+  "ratio": "16:9",
+  "orientation": "landscape",
+  "format": "jpg",
+  "bytes": 227949,
+  "sha256": "166e516cc417585b9f570d6b49c3f35b35abd5ae836735437fce596b32875f3d",
+  "publishedAt": "2026-12-10T18:47:16Z",
+  "author": "Kelvorian sample collection",
+  "source": "",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "localizations": {}
+}

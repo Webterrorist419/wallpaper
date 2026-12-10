@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.jq text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.yml text eol=lf
+*.webp binary
+*.jpg binary
+*.png binary
+*.ico binary
+*.woff2 binary

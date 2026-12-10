@@ -1,0 +1,27 @@
+{
+  "id": "vYuo01NRrrLNQYXn",
+  "filename": "vYuo01NRrrLNQYXn.jpg",
+  "original": "/images/originals/vYuo01NRrrLNQYXn.jpg",
+  "thumbnail": "/images/thumbnails/vYuo01NRrrLNQYXn.webp",
+  "thumbnailSmall": "/images/thumbnails/small/vYuo01NRrrLNQYXn.webp",
+  "title": "Midnight orbit",
+  "description": "Original procedural artwork from the Kelvorian sample collection.",
+  "category": "abstract",
+  "tags": [
+    "abstract",
+    "geometric",
+    "sample"
+  ],
+  "width": 2160,
+  "height": 3840,
+  "ratio": "9:16",
+  "orientation": "portrait",
+  "format": "jpg",
+  "bytes": 331956,
+  "sha256": "da8d1f893e48c0eb2fb9075d18d303aa8e3a2db7b9e0ca36d3d620c8249b3bd9",
+  "publishedAt": "2026-12-10T18:47:15Z",
+  "author": "Kelvorian sample collection",
+  "source": "",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "localizations": {}
+}

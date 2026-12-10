@@ -1,0 +1,27 @@
+{
+  "id": "73CrMkdar2aKeOdX",
+  "filename": "73CrMkdar2aKeOdX.jpg",
+  "original": "/images/originals/73CrMkdar2aKeOdX.jpg",
+  "thumbnail": "/images/thumbnails/73CrMkdar2aKeOdX.webp",
+  "thumbnailSmall": "/images/thumbnails/small/73CrMkdar2aKeOdX.webp",
+  "title": "Blue hour",
+  "description": "Original procedural artwork from the Kelvorian sample collection.",
+  "category": "abstract",
+  "tags": [
+    "abstract",
+    "geometric",
+    "sample"
+  ],
+  "width": 3840,
+  "height": 2160,
+  "ratio": "16:9",
+  "orientation": "landscape",
+  "format": "jpg",
+  "bytes": 187285,
+  "sha256": "da446240157a66b46b86674e98250992e8455030f8283d4f0492e4e19996fca1",
+  "publishedAt": "2026-12-10T18:47:13Z",
+  "author": "Kelvorian sample collection",
+  "source": "",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "localizations": {}
+}

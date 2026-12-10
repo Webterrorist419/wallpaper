@@ -1,0 +1,12 @@
+[Unit]
+Description=Check completed wallpaper uploads every minute
+
+[Timer]
+OnBootSec=60s
+OnUnitActiveSec=60s
+AccuracySec=5s
+Persistent=true
+Unit=kelvorian-wallpapers.service
+
+[Install]
+WantedBy=timers.target

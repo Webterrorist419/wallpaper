@@ -1,0 +1,27 @@
+{
+  "id": "hfBJGZnAz4so8No3",
+  "filename": "hfBJGZnAz4so8No3.jpg",
+  "original": "/images/originals/hfBJGZnAz4so8No3.jpg",
+  "thumbnail": "/images/thumbnails/hfBJGZnAz4so8No3.webp",
+  "thumbnailSmall": "/images/thumbnails/small/hfBJGZnAz4so8No3.webp",
+  "title": "Aureate flow",
+  "description": "Original procedural artwork from the Kelvorian sample collection.",
+  "category": "abstract",
+  "tags": [
+    "abstract",
+    "geometric",
+    "sample"
+  ],
+  "width": 3840,
+  "height": 2160,
+  "ratio": "16:9",
+  "orientation": "landscape",
+  "format": "jpg",
+  "bytes": 243641,
+  "sha256": "a39a8948a77db1746b1bdebb9bd1393195a48f94229044d72483850bbcf23f4d",
+  "publishedAt": "2026-12-10T18:47:12Z",
+  "author": "Kelvorian sample collection",
+  "source": "",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "localizations": {}
+}

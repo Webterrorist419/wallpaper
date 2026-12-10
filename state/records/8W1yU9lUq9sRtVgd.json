@@ -1,0 +1,27 @@
+{
+  "id": "8W1yU9lUq9sRtVgd",
+  "filename": "8W1yU9lUq9sRtVgd.jpg",
+  "original": "/images/originals/8W1yU9lUq9sRtVgd.jpg",
+  "thumbnail": "/images/thumbnails/8W1yU9lUq9sRtVgd.webp",
+  "thumbnailSmall": "/images/thumbnails/small/8W1yU9lUq9sRtVgd.webp",
+  "title": "Soft light",
+  "description": "Original procedural artwork from the Kelvorian sample collection.",
+  "category": "abstract",
+  "tags": [
+    "abstract",
+    "geometric",
+    "sample"
+  ],
+  "width": 3840,
+  "height": 2160,
+  "ratio": "16:9",
+  "orientation": "landscape",
+  "format": "jpg",
+  "bytes": 174741,
+  "sha256": "7116374aa10974e6a5d72660df7700347e849f6cb3d751502c3b6677241e7b95",
+  "publishedAt": "2026-12-10T18:47:17Z",
+  "author": "Kelvorian sample collection",
+  "source": "",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "localizations": {}
+}
