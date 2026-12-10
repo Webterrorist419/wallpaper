@@ -54,7 +54,7 @@ fi
 case $action in
   status) systemctl status kelvorian-wallpapers.timer --no-pager || true; systemctl status nginx --no-pager || true; [[ ! -f $SETTINGS ]] || jq '{domain,installedAt,owner}' "$SETTINGS"; exit 0;;
   logs) exec journalctl -u kelvorian-wallpapers.service -n 100 --no-pager;;
-  backup|rebuild) [[ -f "$DEST/scripts/lib.sh" ]] || fail 'Сайт ещё не установлен.'; script=backup.sh; [[ $action == backup ]] || script=rebuild-catalog.sh; exec runuser -u kelvorian-wallpapers -- bash "$DEST/scripts/$script";;
+  backup|rebuild) [[ -f "$DEST/scripts/lib.sh" ]] || fail 'Сайт ещё не установлен.'; script=backup.sh; [[ $action == backup ]] || script=rebuild-catalog.sh; cd -- "$DEST"; exec runuser -u kelvorian-wallpapers -- bash "$DEST/scripts/$script";;
 esac
 if ! command -v jq >/dev/null || ! command -v openssl >/dev/null; then apt-get update; apt-get install -y --no-install-recommends jq openssl ca-certificates; fi
 saved() { if [[ -f $SETTINGS ]]; then jq -er --arg key "$1" '.[$key] // empty' "$SETTINGS"; fi; }

@@ -4,6 +4,9 @@ set -Eeuo pipefail
 umask 0027
 ROOT=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd -P)
 export ROOT
+# runuser/sudo may inherit an inaccessible cwd such as /root. GNU find
+# restores its starting directory even for absolute paths, so leave it first.
+cd -- "$ROOT"
 CONFIG="$ROOT/config/site.json"
 cfg() { jq -er --arg key "$1" '.[$key]' "$CONFIG"; }
 log() { printf '%s %s\n' "$(date -u +%FT%TZ)" "$*"; }

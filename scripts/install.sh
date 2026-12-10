@@ -67,6 +67,7 @@ if (( examples )); then
 fi
 while IFS= read -r cat; do install -d -o kelvorian-wallpapers -g kelvorian-wallpapers -m 2770 "$DEST/incoming/$cat"; done < <(jq -r '.[].id' "$DEST/config/categories.json")
 flock -u 9
+cd -- "$DEST"
 runuser -u kelvorian-wallpapers -- bash "$DEST/scripts/check-dependencies.sh"
 runuser -u kelvorian-wallpapers -- bash "$DEST/scripts/rebuild-catalog.sh"
 install -m 0644 "$SOURCE/systemd/kelvorian-wallpapers.service" /etc/systemd/system/

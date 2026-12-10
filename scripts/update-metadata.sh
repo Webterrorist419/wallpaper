@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 set -Eeuo pipefail
+# Preserve a caller-relative patch path before the shared library enters ROOT.
+if [[ $# == 2 && $2 != /* ]]; then set -- "$1" "$PWD/$2"; fi
 source "$(dirname -- "$0")/lib.sh"
 [[ ${1:-} == --help ]] && { echo 'Usage: update-metadata.sh ID patch.json — update title/description/category/tags/author/source/license/localizations'; exit 0; }
 [[ $# == 2 ]] || die 'Expected ID and JSON patch; use --help'

@@ -96,3 +96,7 @@ sudo -u kelvorian-wallpapers bash /var/www/wallpapers/scripts/verify-integrity.s
 На реальном домене проверьте desktop/mobile, обе темы, языки, скачивание, HTTP 206 Range, 404, запрет POST/PUT/PATCH/DELETE, недоступность `/incoming/`, `/state/`, `/scripts/`, `/config/`, `/backups/` и кеш CDN. Локальные результаты: [TEST-REPORT.md](../TEST-REPORT.md).
 
 Если nginx хотите настроить вручную, доступен низкоуровневый путь `sudo bash scripts/install.sh --origin https://wallpaper.kelvorian.online`: только генератор и таймер, без nginx.org/HTTPS. Основной рекомендуемый вход — корневой `install.sh`.
+
+### Ошибка find при запуске из /root
+
+Сообщение `find: Failed to restore initial working directory: /root: Permission denied` в ранней версии означало, что непривилегированный обработчик унаследовал закрытый рабочий каталог root. Это исправлено: команды переходят в каталог проекта до обхода файлов. Повторно загрузите актуальный корневой установщик и выберите «Установить сайт»; существующие оригиналы и метаданные сохраняются. Менять разрешения `/root` не нужно. Для старой локальной копии временный обход — запускать её из `/tmp`.

@@ -21,6 +21,8 @@ jobs:
         run: bash scripts/check-dependencies.sh
       - name: Static output
         run: python3 tests/check-output.py public
+      - name: Restricted working directory regression
+        run: sudo bash tests/restricted-cwd.sh
       - name: Publication and recovery
         run: bash tests/integration.sh
       - name: EXIF, pagination and backups
