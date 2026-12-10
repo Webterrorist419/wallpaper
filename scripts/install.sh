@@ -46,6 +46,8 @@ if [[ -n $origin ]]; then
   mv -f -- "$DEST/config/site.json.tmp" "$DEST/config/site.json"
 fi
 install -m 0640 -o root -g kelvorian-wallpapers "$SOURCE/config/imagemagick/policy.xml" "$DEST/config/imagemagick/policy.xml"
+install -d -m 0750 -o root -g kelvorian-wallpapers "$DEST/config/fixtures"
+install -m 0640 -o root -g kelvorian-wallpapers "$SOURCE/config/fixtures/codec.avif" "$DEST/config/fixtures/codec.avif"
 cp -a -- "$SOURCE/public/assets" "$DEST/public/"
 chown -R root:root "$DEST/public/assets"
 find "$DEST/public/assets" -type d -exec chmod 0755 '{}' +

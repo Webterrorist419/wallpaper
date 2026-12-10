@@ -14,7 +14,8 @@ pass() { printf 'PASS %s\n' "$1"; }
 count() { find state/records -name '*.json' | wc -l; }
 run() { bash scripts/process-wallpapers.sh > "$TEST_ROOT/run.log" 2>&1 || { cat "$TEST_ROOT/run.log"; return 1; }; }
 configset() { jq "$1" config/site.json > config/site.json.tmp; mv config/site.json.tmp config/site.json; }
-for format in jpg png webp avif; do "$IM" public/assets/icons/icon-192.png -resize "${format:+64}x32!" "incoming/space/test.$format"; done
+for format in jpg png webp; do "$IM" public/assets/icons/icon-192.png -resize 64x32! "incoming/space/test.$format"; done
+cp config/fixtures/codec.avif incoming/space/test.avif
 printf '<svg xmlns="http://www.w3.org/2000/svg"/>' > incoming/reject.svg
 printf '\211PNG\r\n\032\ncorrupt' > incoming/broken.png
 cp public/assets/icons/icon-192.png incoming/upload.png.filepart

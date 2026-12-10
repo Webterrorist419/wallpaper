@@ -8,6 +8,7 @@
 *.mjs text eol=lf
 *.yml text eol=lf
 *.webp binary
+*.avif binary
 *.jpg binary
 *.png binary
 *.ico binary

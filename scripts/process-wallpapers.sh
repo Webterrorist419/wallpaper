@@ -47,7 +47,7 @@ while IFS= read -r -d '' file; do
     ffd8ff*) coder=JPEG;;
     89504e470d0a1a0a*) coder=PNG;;
     52494646????????57454250*) coder=WEBP;;
-    ????????6674797061766966*|????????6674797061766973*) coder=AVIF;;
+    ????????6674797061766966*|????????6674797061766973*) coder=HEIC;;
     *) reject "$file" 'Unsupported signature (only JPEG, PNG, WebP, AVIF)'; rm -f "$observation"; continue;;
   esac
   # Prefix a known coder; absolute filenames are passed as one literal argument.

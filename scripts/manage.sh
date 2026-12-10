@@ -36,6 +36,8 @@ while (( $# )); do
   esac
   shift
 done
+skip_prompts=0
+if [[ -n $cert && -n $key ]]; then skip_prompts=1; fi
 (( EUID==0 )) || fail 'Запустите установщик через sudo или от root.'
 if [[ -z $action ]]; then
   [[ -t 0 ]] || fail 'Для меню нужен интерактивный терминал; используйте явное действие с параметрами.'
@@ -96,7 +98,7 @@ if [[ $action == uninstall ]]; then
 fi
 [[ $action != update || -f $SETTINGS ]] || fail 'Для обновления сначала установите сайт через новое меню.'
 nginx_os /etc/os-release
-if [[ -t 0 && $action == install ]]; then
+if [[ -t 0 && $action == install && $skip_prompts == 0 ]]; then
   read -r -p "Домен [$domain]: " value; domain=${value:-$domain}
   if [[ -z $cert && -f /etc/nginx/conf.d/kelvorian.conf ]]; then cert=$(awk '$1=="ssl_certificate"{gsub(/[;"]/,"",$2);print $2;exit}' /etc/nginx/conf.d/kelvorian.conf); fi
   if [[ -z $key && -f /etc/nginx/conf.d/kelvorian.conf ]]; then key=$(awk '$1=="ssl_certificate_key"{gsub(/[;"]/,"",$2);print $2;exit}' /etc/nginx/conf.d/kelvorian.conf); fi
