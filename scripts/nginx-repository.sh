@@ -37,7 +37,7 @@ nginx_removed_packages_safe() {
 }
 nginx_install_official() {
   (( EUID==0 )) || { nginx_fail 'Нужен root.'; return 1; }
-  nginx_os
+  nginx_os /etc/os-release
   local arch stage keyring source pin version file existing=0
   arch=$(dpkg --print-architecture)
   [[ $arch == amd64 || $arch == arm64 ]] || { nginx_fail 'Поддерживаются amd64 и arm64.'; return 1; }

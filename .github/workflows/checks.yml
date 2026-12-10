@@ -6,7 +6,9 @@ jobs:
   static-and-publisher:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - name: Dependencies
         run: sudo apt-get update && sudo apt-get install -y imagemagick jq shellcheck libxml2-utils tidy
       - name: Shell and JavaScript checks

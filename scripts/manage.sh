@@ -95,7 +95,7 @@ if [[ $action == uninstall ]]; then
   exit 0
 fi
 [[ $action != update || -f $SETTINGS ]] || fail 'Для обновления сначала установите сайт через новое меню.'
-nginx_os
+nginx_os /etc/os-release
 if [[ -t 0 && $action == install ]]; then
   read -r -p "Домен [$domain]: " value; domain=${value:-$domain}
   if [[ -z $cert && -f /etc/nginx/conf.d/kelvorian.conf ]]; then cert=$(awk '$1=="ssl_certificate"{gsub(/[;"]/,"",$2);print $2;exit}' /etc/nginx/conf.d/kelvorian.conf); fi
