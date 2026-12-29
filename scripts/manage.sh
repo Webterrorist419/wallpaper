@@ -128,6 +128,7 @@ nginx_install_official
 nginx -t
 if [[ -d $DEST && ! -f "$DEST/scripts/process-wallpapers.sh" ]]; then fail 'Каталог /var/www/wallpapers занят посторонними файлами.'; fi
 install -d -m 0700 /var/backups/wallpaper
+backup=''
 if [[ -d "$DEST/config" ]]; then
   systemctl stop kelvorian-wallpapers.timer 2>/dev/null || true
   exec 9>"$DEST/state/lock"; flock 9
@@ -171,5 +172,19 @@ if [[ -e /usr/local/bin/wallpaper ]] && ! grep -Fq '# Managed by Webterrorist419
 else
   printf '%s\n' '#!/usr/bin/env bash' '# Managed by Webterrorist419/wallpaper' 'exec /bin/bash /var/www/wallpapers/scripts/manage.sh "$@"' > "$stage/command"
   install -m 0755 "$stage/command" /usr/local/bin/wallpaper
+fi
+# Rotate only the automatic pre-update archives after Nginx accepted the site.
+rotate_update_archives() {
+  local latest=$1 directory=${1%/*} old
+  [[ -f $latest && ! -L $latest && $(realpath -e "$directory") == "$directory" ]] || return 0
+  tar -tzf "$latest" >/dev/null || return 1
+  for old in "$directory"/before-update-*.tar.gz; do
+    [[ ${old##*/} =~ ^before-update-[0-9]{8}T[0-9]{6}Z-[0-9]+\.tar\.gz$ ]] || continue
+    [[ -f $old && ! -L $old && $old -ot $latest ]] || continue
+    rm -f -- "$old" || return 1
+  done
+}
+if [[ $action == update && -n $backup ]]; then
+  rotate_update_archives "$backup" || echo 'Не удалось очистить старые архивы обновлений.' >&2
 fi
 printf '\nГотово: https://%s\nЗагрузка WinSCP: %s/incoming/\nМеню управления: sudo wallpaper\n' "$domain" "$DEST"
